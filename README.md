@@ -18,7 +18,7 @@ npm install
 
 ## Configuração
 
-Crie um arquivo `.env` na raiz do projeto com estas variáveis:
+Crie um arquivo `.env` na raiz do projeto com estas variáveis (que podem também ser visualizadas no `.env.example`:
 
 ```env
 PORT=3200
@@ -34,8 +34,6 @@ RECAPTCHA_SECRET_KEY=SUA_SECRET_KEY_DO_RECAPTCHA
 No Mailtrap, copie as credenciais em **Sending Domains → seu domínio → Integration → SMTP → Transactional**. Para essa configuração, `SMTP_USER` é `api` e `SMTP_PASS` é o token indicado pelo Mailtrap. O endereço de `EMAIL_FROM` precisa ser autorizado no domínio de envio. `EMAIL_TO` é o endereço que receberá as mensagens.
 
 A site key do reCAPTCHA está no atributo `data-sitekey` de `public/contactform.html`. A `RECAPTCHA_SECRET_KEY` do `.env` é usada pelo servidor para verificar a resposta do formulário. Configure o reCAPTCHA v2 para permitir `localhost` durante o desenvolvimento.
-
-Não compartilhe nem envie o arquivo `.env` para o GitHub. Ele está listado no `.gitignore`.
 
 ## Executar em desenvolvimento
 
